@@ -57,3 +57,11 @@ POST /v1/tasks/{id}/complete prüfen. Keine echten Tokens in Fehlerberichte aufn
 ## Entwicklung
 
 Python 3.14 mit homeassistant==2026.12.2. Tests mit `python -m unittest`.
+
+## Lizenz
+
+Diese Integration steht unter der [Apache License 2.0](LICENSE).
+
+## KI-Unterstützung
+
+Bei der Entwicklung des Codes, der Tests und der Dokumentation kam OpenAI Codex zum Einsatz. Die Integration schreibt Änderungen direkt an den Mindwtr-Server. Sichere deine Aufgaben vor dem ersten Test.
