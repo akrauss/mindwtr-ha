@@ -1,0 +1,15 @@
+set_status:
+  target:
+    entity:
+      domain: todo
+      integration: mindwtr
+  fields:
+    uid:
+      required: true
+      selector:
+        text:
+    status:
+      required: true
+      selector:
+        select:
+          options: [inbox, next, waiting, someday, reference, done]

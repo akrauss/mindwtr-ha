@@ -1,0 +1,12 @@
+{
+  "domain": "mindwtr",
+  "name": "Mindwtr",
+  "codeowners": [
+    "@akrauss"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/akrauss/mindwtr-ha",
+  "iot_class": "cloud_polling",
+  "version": "0.2.0",
+  "issue_tracker": "https://github.com/akrauss/mindwtr-ha/issues"
+}
