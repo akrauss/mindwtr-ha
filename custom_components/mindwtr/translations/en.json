@@ -1,0 +1,51 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Mindwtr",
+        "data": {
+          "url": "Server URL (https://…)",
+          "token": "Sync token",
+          "name": "Connection name (e.g. Personal)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Mindwtr",
+        "data": {
+          "token": "Sync token"
+        }
+      },
+      "reconfigure": {
+        "title": "Mindwtr",
+        "data": {
+          "name": "Connection name (e.g. Personal)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid token",
+      "invalid_url": "HTTPS required",
+      "cannot_connect": "Unable to load tasks",
+      "invalid_name": "Enter a unique name"
+    },
+    "abort": {
+      "already_configured": "Already configured",
+      "reauth_successful": "Token updated",
+      "reconfigure_successful": "Name updated"
+    }
+  },
+  "services": {
+    "set_status": {
+      "name": "Change status",
+      "description": "Move task",
+      "fields": {
+        "uid": {
+          "name": "Task UID"
+        },
+        "status": {
+          "name": "Status"
+        }
+      }
+    }
+  }
+}
